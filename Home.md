@@ -41,6 +41,11 @@ like
 ```
 ### --u or --update
 
-are yaar pachchi lakhis 
+it will update package list and store it into /Amzy/list/
+
+### --c
+
+it will clean all downloaded packages leftovers
+
 
 
